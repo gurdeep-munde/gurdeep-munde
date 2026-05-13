@@ -12,15 +12,18 @@ I sit at the intersection of factory operations and analytics. Currently a Manuf
 - **Squint AI rollout** for AI-generated SOPs at AEM.
 - **PLC programming** for cleanroom automation; pressure-drop and particle-counter machine programming.
 
-## Portfolio — three end-to-end manufacturing-DS projects
+## Portfolio — end-to-end industrial-DS projects
 
 | Project | Problem | Stack | Headline result |
 |---|---|---|---|
 | [cmapss-predictive-maintenance](https://github.com/gurdeep-munde/cmapss-predictive-maintenance) | Remaining-useful-life on NASA turbofan engines, framed for Part-145 MRO | Python · scikit-learn · PyTorch | LSTM beats classical baselines — RMSE 15.5 vs 18.5 |
 | [secom-yield-prediction](https://github.com/gurdeep-munde/secom-yield-prediction) | Semiconductor yield, severe class imbalance | Python · scikit-learn · SHAP | RF catches 50% of failures at 32% precision; 43 of 450 sensors carry 80% of signal |
 | [steel-energy-forecasting](https://github.com/gurdeep-munde/steel-energy-forecasting) | Day-ahead energy load for a steel plant | Python · statsmodels · scikit-learn | Gradient boosting cuts MAE in half vs best classical baseline |
+| [ship-engine-anomaly-detection](https://github.com/gurdeep-munde/ship-engine-anomaly-detection) | Unsupervised anomaly flagging on real marine-engine sensor data | Python · scikit-learn | IF and One-Class SVM agree on 89% of flags; 1.2% three-way intersection is the actionable shortlist |
 
 Each repo opens with a problem framing, walks through executed notebooks with embedded plots, and ends with a "what I'd do next in production" section — the operational concerns that turn a notebook into a system.
+
+For broader data-science coursework — clustering, dropout classification, retail time-series forecasting, NLP sentiment / topic modelling — see [Portfolio](https://github.com/gurdeep-munde/portfolio), the index of my Cambridge DS Career Accelerator projects.
 
 ## What I'm looking for
 
