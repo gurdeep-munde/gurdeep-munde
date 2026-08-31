@@ -23,8 +23,6 @@ I sit at the intersection of factory operations and analytics. Currently a Manuf
 
 Each repo opens with a problem framing, walks through executed notebooks with embedded plots, and ends with a "what I'd do next in production" section — the operational concerns that turn a notebook into a system.
 
-For broader data-science coursework — clustering, dropout classification, retail time-series forecasting, NLP sentiment / topic modelling — see [Portfolio](https://github.com/gurdeep-munde/portfolio), the index of my Cambridge DS Career Accelerator projects.
-
 ## What I'm looking for
 
 Hybrid Manufacturing + Data Science roles — Manufacturing Data Scientist, Process / Yield DS, Smart Factory / Industry 4.0 Engineer, Predictive Maintenance Engineer. Industry-agnostic. Remote-preferred, especially with Industrial AI / IIoT vendors where manufacturing-floor experience is a differentiator.
