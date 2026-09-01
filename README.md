@@ -2,14 +2,14 @@
 
 **Manufacturing Engineer (15+ years) → Data Science hybrid (Cambridge, 2026)**
 
-I sit at the intersection of factory operations and analytics. Currently a Manufacturing Engineer at AEM (AMETEK MRO Stansted) in aerospace MRO under CAA / EASA / FAA Part 145. Just completed the Cambridge Data Science Career Accelerator — now actively pivoting into hybrid Data-Science-in-Manufacturing roles.
+I sit at the intersection of factory operations and analytics. Currently a Manufacturing Engineer at a UK aerospace MRO company under CAA / EASA / FAA Part 145. Just completed the Cambridge Data Science Career Accelerator — now actively pivoting into hybrid Data-Science-in-Manufacturing roles.
 
 ## What I've shipped
 
 - **4M Analysis Model adopted by ASML across their global processes** (UCT Cambridge, 2024) — the flagship credential.
 - **Microsoft Power App** for cleanroom task management — mobile-first, deployed.
 - **Forecasting model** for daily production KPIs at Munde Mechanical Works.
-- **Squint AI rollout** for AI-generated SOPs at AEM.
+- **AI-generated SOP rollout** at my current aerospace MRO employer.
 - **PLC programming** for cleanroom automation; pressure-drop and particle-counter machine programming.
 
 ## Portfolio — end-to-end industrial-DS projects
@@ -30,4 +30,3 @@ Hybrid Manufacturing + Data Science roles — Manufacturing Data Scientist, Proc
 ## How to reach me
 
 - Email: gurdeepsmunde@gmail.com
-- LinkedIn: [linkedin.com/in/gurdeepmunde](https://www.linkedin.com/in/gurdeepmunde)
